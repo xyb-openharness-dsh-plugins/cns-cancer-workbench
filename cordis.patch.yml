@@ -1,0 +1,5 @@
+- insert:
+    - id: cns-main
+      name: "@xyb-community/cns-cancer-workbench"
+      config:
+        root: !!js dshHomePath('cns-cancer')
