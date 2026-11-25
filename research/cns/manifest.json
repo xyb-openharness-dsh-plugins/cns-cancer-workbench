@@ -1,0 +1,55 @@
+{
+  "disease": "Central Nervous System Cancers",
+  "diseaseZh": "中枢神经系统肿瘤",
+  "source": "ClinicalTrials.gov API v2",
+  "snapshotDate": "2026-11-25",
+  "retrievedAt": "2026-11-25T02:05:20.101Z",
+  "recordCount": 199,
+  "dbCount": 199,
+  "sourceStatusRows": 5,
+  "queries": [
+    {
+      "query": "Glioma",
+      "source_id": "ctgov-glioma",
+      "state": "ok",
+      "total_count": 3604,
+      "fetched_count": 50
+    },
+    {
+      "query": "Astrocytoma",
+      "source_id": "ctgov-astrocytoma",
+      "state": "ok",
+      "total_count": 2334,
+      "fetched_count": 50
+    },
+    {
+      "query": "Oligodendroglioma",
+      "source_id": "ctgov-oligodendroglioma",
+      "state": "ok",
+      "total_count": 423,
+      "fetched_count": 50
+    },
+    {
+      "query": "Meningioma",
+      "source_id": "ctgov-meningioma",
+      "state": "ok",
+      "total_count": 315,
+      "fetched_count": 50
+    },
+    {
+      "query": "Primary CNS Lymphoma",
+      "source_id": "ctgov-pcnsl",
+      "state": "ok",
+      "total_count": 404,
+      "fetched_count": 50
+    }
+  ],
+  "files": {
+    "trials.jsonl": {
+      "sha256": "41295b83e4c4d92eca00889c3fc4daeafcb2511fe7d6220940624b60182dc784"
+    },
+    "trials.sqlite": {
+      "sha256": "c24f80b88ad98b7b69ba86014bf676f778c94859495a0c5ae68c0134c5855683"
+    }
+  }
+}
